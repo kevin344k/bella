@@ -7,6 +7,7 @@ import Testimonials from '../components/Testimonials'
 import AutoSliders from '../components/AutoSliders'
 import WhatsAppButton from '../components/WhatsAppButton'
 import WhatsAppDemoSetter from '../components/WhatsAppDemoSetter'
+import ZapatosSection from '../components/ZapatosSection'
 
 const catalogs = [
   {
@@ -56,6 +57,8 @@ export default function Home() {
       </section>
 
       <OfertasCarousel />
+
+      <ZapatosSection />
 
       <CategoriasSection />
 

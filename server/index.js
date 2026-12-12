@@ -56,7 +56,7 @@ function clean(p, prev = {}) {
     ...prev,
     name: String(p.name).slice(0, 120),
     description: String(p.description || '').slice(0, 1000),
-    category: ['mujer', 'hombre', 'ninos', 'hogar'].includes(p.category) ? p.category : (() => { throw new Error('Categoría inválida') })(),
+    category: ['mujer', 'hombre', 'zapatos', 'ninos', 'hogar'].includes(p.category) ? p.category : (() => { throw new Error('Categoría inválida') })(),
     brand: String(p.brand || '').slice(0, 40),
     price,
     oldPrice: oldPrice && oldPrice > 0 ? oldPrice : null,

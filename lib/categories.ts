@@ -1,6 +1,7 @@
 export const CATEGORIES = [
   { slug: 'mujer', label: 'Mujer' },
   { slug: 'hombre', label: 'Hombre' },
+  { slug: 'zapatos', label: 'Zapatos' },
   { slug: 'ninos', label: 'Niños' },
   { slug: 'hogar', label: 'Hogar' },
 ] as const
